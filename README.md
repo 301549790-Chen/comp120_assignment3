@@ -39,6 +39,6 @@ Chen: Coded the abstract base class `GameCard` and the `Card` class. Implemented
 
 Ibraheem: Developed core parts of `GameManager` class. Implemented encapsulation with private match‑count attributes, getter and modifier methods, mouse‑click event callback, and win‑condition checking logic.
 
-Thomas: Implemented card creation & shuffle logic, click‑block lock mechanism and delayed flip‑back logic inside GameManager. Performed code testing, bug fixes, prepared README documentation.
+Thomas: Implemented card creation & shuffle logic, click‑block lock mechanism and delayed flip‑back logic inside GameManager. Performed code testing, fixed bug, prepared README documentation.
 
 GitHub URL: 301549790-Chen/comp120_assignment3: COMP120_versioncontrol
